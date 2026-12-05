@@ -1,0 +1,24 @@
+Trade Journal
+Copyright (C) 2026 Shadowcsgo
+Licensed under the GNU Affero General Public License v3.0 only (see LICENSE).
+
+This product includes third-party software:
+
+TradingView Lightweight Charts™
+Copyright (c) TradingView, Inc. https://www.tradingview.com/
+Licensed under the Apache License 2.0. Charts show the TradingView attribution
+link required by that license (layout.attributionLogo).
+
+Dexie.js, Copyright (c) 2014-2017 David Fahlander. Apache License 2.0.
+
+Other dependencies are under MIT, ISC, BSD-2/3-Clause, BlueOak-1.0.0, 0BSD and
+Apache-2.0 licenses; see each package in node_modules for its license text.
+Build-time only (not shipped in the static site): sharp/libvips (LGPL-3.0),
+caniuse-lite (CC-BY-4.0).
+
+Market data, fetched directly by the visitor's browser and never re-served:
+- Binance public market-data APIs (api.binance.com, fapi.binance.com)
+- CoinGecko free API, "Powered by CoinGecko" (https://www.coingecko.com)
+- Jupiter public APIs (lite-api.jup.ag, perps-api.jup.ag)
+- PublicNode Solana RPC (solana-rpc.publicnode.com)
+Each provider's terms apply to its data. See README, "Data sources and terms".

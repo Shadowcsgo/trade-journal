@@ -1,0 +1,214 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-profit: var(--profit);
+  --color-loss: var(--loss);
+  --color-good: var(--good);
+  --color-warning: var(--warning);
+  --color-serious: var(--serious);
+  --color-critical: var(--critical);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: #0d0d0d;
+  --foreground: #f0efec;
+  --card: #1a1a19;
+  --card-foreground: #f0efec;
+  --popover: #1f1f1e;
+  --popover-foreground: #f0efec;
+  --primary: #f0efec;
+  --primary-foreground: #1a1a19;
+  --secondary: #262625;
+  --secondary-foreground: #f0efec;
+  --muted: #262625;
+  --muted-foreground: #a3a29b;
+  --accent: #2c2c2a;
+  --accent-foreground: #f0efec;
+  --destructive: #e66767;
+  --border: rgba(255, 255, 255, 0.09);
+  --input: rgba(255, 255, 255, 0.14);
+  --ring: #3987e5;
+  /* categorical series slots (dark steps) */
+  --chart-1: #3987e5;
+  --chart-2: #d95926;
+  --chart-3: #199e70;
+  --chart-4: #c98500;
+  --chart-5: #d55181;
+  /* P&L polarity — always paired with a +/− sign, never color alone */
+  --profit: #22b573;
+  --loss: #e66767;
+  /* status */
+  --good: #0ca30c;
+  --warning: #fab219;
+  --serious: #ec835a;
+  --critical: #d03b3b;
+  --grid: #2c2c2a;
+  --axis: #383835;
+  --sidebar: #141413;
+  --sidebar-foreground: #f0efec;
+  --sidebar-primary: #3987e5;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #262625;
+  --sidebar-accent-foreground: #f0efec;
+  --sidebar-border: rgba(255, 255, 255, 0.08);
+  --sidebar-ring: #3987e5;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
+@layer utilities {
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* ---------- canvas (React Flow themed to the app) ---------- */
+.canvas-root .react-flow {
+  --xy-background-color: #121211;
+  --xy-edge-stroke: #8f8e88;
+  --xy-edge-stroke-selected: #e8e6df;
+  --xy-connectionline-stroke: #5aa9ff;
+  --xy-connectionline-stroke-width: 1.75;
+  --xy-selection-background-color: rgba(90, 169, 255, 0.08);
+  --xy-selection-border: 1px solid rgba(90, 169, 255, 0.6);
+  --xy-minimap-background-color: #1a1a19;
+  --xy-attribution-background-color: transparent;
+}
+.canvas-root .react-flow__attribution a {
+  color: #55554f;
+}
+.canvas-root .react-flow__node {
+  font-family: inherit;
+}
+.canvas-card {
+  border-color: #33332f;
+  transition:
+    border-color 120ms,
+    box-shadow 120ms;
+}
+.react-flow__node:hover .canvas-card {
+  border-color: #4a4a45;
+}
+.canvas-card-selected,
+.react-flow__node:hover .canvas-card-selected {
+  box-shadow: 0 0 0 1.5px #5aa9ff;
+}
+/* connection points appear on hover, like Obsidian */
+.canvas-root .canvas-handle {
+  width: 10px;
+  height: 10px;
+  border: 1.5px solid #5aa9ff;
+  background: #121211;
+  opacity: 0;
+  transition: opacity 120ms;
+}
+.canvas-root .react-flow__node:hover .canvas-handle,
+.canvas-root .react-flow__node.selected .canvas-handle,
+.canvas-root .connectingfrom,
+.canvas-root .react-flow.connecting .canvas-handle {
+  opacity: 1;
+}
+.canvas-root .canvas-resize-line {
+  border-color: transparent !important;
+}
+.canvas-root .canvas-resize-handle {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  border: 1.5px solid #5aa9ff;
+  background: #121211;
+}
+.canvas-minimap {
+  border: 1px solid #2c2c2a;
+  border-radius: 6px;
+  overflow: hidden;
+}
